@@ -1,8 +1,8 @@
 <div align="center">
 
-# Mini Indoor GPS
+# Fine Timing Measurement Indoor Positioning System
 
-**Indoor 3-D positioning with ESP32-S3 boards and Wi-Fi Fine Timing Measurement (802.11mc)**
+**3-D indoor positioning with ESP32-S3 boards and Wi-Fi 802.11mc time-of-flight ranging**
 
 EE 250 Final Project · **Olu Olowe** & **Leo Luo**
 
