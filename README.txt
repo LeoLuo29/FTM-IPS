@@ -91,9 +91,3 @@ ESP-IDF v6.1 (Espressif): esp_wifi (802.11mc FTM initiator/responder),
 Qt 6.5+: Core, Gui, Widgets, SerialPort, Test
 NumPy (Python numeric arrays and least squares)
 CMake, Python 3 standard library
-
-AI use
-------
-We used Claude (Anthropic) as a coding and research assistant for parts of
-the firmware, the Python tools and tests, the visualizer's setup window, and
-the writeup. Files written with AI help say so in a comment.
