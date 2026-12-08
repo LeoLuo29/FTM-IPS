@@ -1,0 +1,3 @@
+AI Usage Acknowledgement
+
+AI assistance was used during the development of this project.
