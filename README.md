@@ -6,6 +6,8 @@
 
 EE 250 Final Project · **Olu Olowe** & **Leo Luo**
 
+[![Paper](https://img.shields.io/badge/Read_the_paper-PDF-B31B1B?logo=adobeacrobatreader&logoColor=white)](docs/FTM-IPS_paper.pdf)
+
 ![ESP-IDF](https://img.shields.io/badge/ESP--IDF-v6.1-E7352C?logo=espressif&logoColor=white)
 ![Qt](https://img.shields.io/badge/Qt-6.5%2B-41CD52?logo=qt&logoColor=white)
 ![C](https://img.shields.io/badge/C-firmware-A8B9CC?logo=c&logoColor=white)
@@ -25,6 +27,10 @@ Five or six ESP32-S3 **anchors** sit at known spots in a room. A **mobile** ESP3
 <p align="center">
   <img src="docs/images/pipeline.png" alt="Signal processing pipeline: FTM session, screening, median and EMA filtering, then three paths (FTM, RSSI, FTM integrated changes) to a position" width="100%">
 </p>
+
+## Paper
+
+Our 2-page write-up, [**Indoor Positioning System with Wi-Fi Fine Timing Measurement (FTM-IPS) & Raw RF Signal Strength Measurement**](docs/FTM-IPS_paper.pdf), covers the background, the components, the signal processing and position calculation, and what we learned from hardware testing.
 
 ## Folder layout
 
